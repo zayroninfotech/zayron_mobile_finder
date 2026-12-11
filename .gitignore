@@ -1,0 +1,36 @@
+cat >> .gitignore <<'EOF'
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# IDE and OS
+.idea/
+.DS_Store
+
+# Local project-scoped PostgreSQL cluster & logs
+.pgdata/
+*.pid
+postgres.log
+EOF
+
+/designs
+client/.next-agent/

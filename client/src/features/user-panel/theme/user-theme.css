@@ -1,0 +1,51 @@
+:root {
+  --zf-accent: #0284c7;
+  --zf-success: #15803d;
+  --zf-warning: #d97706;
+  --zf-error: #dc2626;
+  --zf-font-display: "Plus Jakarta Sans", "Instrument Sans", system-ui, sans-serif;
+  --zf-font-body: "Instrument Sans", system-ui, sans-serif;
+  --zf-font-mono: "JetBrains Mono", "Red Hat Mono", ui-monospace, monospace;
+}
+
+.user-portal {
+  --zf-primary: #4e45dc;
+  --zf-on-primary: #ffffff;
+  --zf-primary-hover: #3f37b8;
+  --zf-secondary: #eef2ff;
+  --zf-on-secondary: #1e1b4b;
+  --zf-background: #f8fafc;
+  --zf-on-background: #0f172a;
+  --zf-surface: #ffffff;
+  --zf-on-surface: #0f172a;
+  --zf-surface-variant: #f1f5f9;
+  --zf-on-surface-variant: #64748b;
+  --zf-outline: #cbd5e1;
+  --zf-outline-variant: #e2e8f0;
+  min-height: 100dvh;
+  background-color: var(--zf-background);
+  color: var(--zf-on-background);
+  font-family: var(--zf-font-body);
+}
+
+.dark .user-portal {
+  --zf-primary: #6366f1;
+  --zf-on-primary: #ffffff;
+  --zf-primary-hover: #4f46e5;
+  --zf-secondary: rgba(99, 102, 241, 0.14);
+  --zf-on-secondary: #e0e7ff;
+  --zf-background: #090d16;
+  --zf-on-background: #f8fafc;
+  --zf-surface: #0f1623;
+  --zf-on-surface: #f8fafc;
+  --zf-surface-variant: #172033;
+  --zf-on-surface-variant: #94a3b8;
+  --zf-outline: #334155;
+  --zf-outline-variant: #1e293b;
+}
+
+.user-portal h1,
+.user-portal h2,
+.user-portal h3 {
+  font-family: var(--zf-font-display);
+}

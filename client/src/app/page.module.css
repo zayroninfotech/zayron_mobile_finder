@@ -1,0 +1,594 @@
+.landing {
+  --primary: #4e45dc;
+  --primary-hover: #3f37b8;
+  --ink: #0f172a;
+  --muted: #526078;
+  --outline: #e2e8f0;
+  --surface: #ffffff;
+  --canvas: #f8fafc;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: "Instrument Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 0.0625rem solid var(--outline);
+  background: rgb(255 255 255 / 94%);
+  backdrop-filter: blur(0.875rem);
+}
+
+.headerInner,
+.hero,
+.featureSection,
+.howSection,
+.footer {
+  width: min(100% - 2.5rem, 70rem);
+  margin-inline: auto;
+}
+
+.headerInner {
+  display: flex;
+  min-height: 4.75rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.brand {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--ink);
+  font-size: 1.1rem;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+  text-decoration: none;
+}
+
+.brandMark {
+  display: grid;
+  width: 2.375rem;
+  height: 2.375rem;
+  place-items: center;
+  border-radius: 0.6875rem;
+  background: var(--primary);
+  color: #fff;
+}
+
+.brandMark svg,
+.deviceIcon svg {
+  width: 1.4375rem;
+  height: 1.4375rem;
+}
+
+.mainNav,
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.mainNav a,
+.loginLink,
+.footer > a:last-child {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.mainNav a:hover,
+.loginLink:hover,
+.footer > a:last-child:hover {
+  color: var(--primary);
+}
+
+.headerActions {
+  gap: 0.8rem;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  min-height: 2.875rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  border: 0.0625rem solid transparent;
+  border-radius: 0.5625rem;
+  padding: 0.72rem 1.1rem;
+  font-size: 0.94rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    transform 150ms ease;
+}
+
+.primaryButton {
+  background: var(--primary);
+  color: #fff;
+}
+
+.primaryButton:hover {
+  transform: translateY(-0.0625rem);
+  background: var(--primary-hover);
+}
+
+.secondaryButton {
+  border-color: #cbd5e1;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.secondaryButton:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(22.5rem, 0.92fr);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 6rem);
+  padding-block: clamp(4.5rem, 9vw, 7.5rem);
+}
+
+.heroCopy {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow,
+.sectionEyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  color: var(--primary);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.105em;
+  text-transform: uppercase;
+}
+
+.statusDot {
+  width: 0.5rem;
+  height: 0.5rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #15803d;
+}
+
+.hero h1 {
+  max-width: 42.5rem;
+  margin: 1.1rem 0 1.15rem;
+  font-family: "Red Hat Display", "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 700;
+  letter-spacing: -0.065em;
+  line-height: 0.99;
+  text-wrap: balance;
+}
+
+.heroDescription {
+  max-width: 35rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  line-height: 1.7;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.75rem;
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.4rem;
+  border-top: 0.0625rem solid var(--outline);
+  padding-top: 1.4rem;
+}
+
+.highlights div {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.highlights strong {
+  font-size: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.highlights span {
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+.previewScene {
+  position: relative;
+  isolation: isolate;
+  perspective: 68.75rem;
+}
+
+.previewCard {
+  position: relative;
+  z-index: 1;
+  border: 0.0625rem solid #e0e3f0;
+  border-radius: 1.25rem;
+  padding: 1.2rem;
+  background: var(--surface);
+  box-shadow: 0 1.75rem 5rem rgb(40 43 90 / 14%);
+  transform: rotateY(-7deg) rotateX(2deg);
+  transition: transform 300ms ease;
+}
+
+.previewScene:hover .previewCard {
+  transform: rotateY(-2deg) rotateX(0);
+}
+
+.previewHeader,
+.deviceIdentity,
+.previewFooter,
+.previewFooter > span:first-child {
+  display: flex;
+  align-items: center;
+}
+
+.previewHeader,
+.previewFooter {
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.deviceIdentity {
+  min-width: 0;
+  gap: 0.75rem;
+}
+
+.deviceIdentity > div {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.deviceIdentity strong {
+  font-size: 0.98rem;
+}
+
+.deviceIdentity > div > span {
+  color: var(--muted);
+  font-size: 0.79rem;
+}
+
+.deviceIcon {
+  display: grid;
+  width: 2.625rem;
+  height: 2.625rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #eeedff;
+  color: var(--primary);
+}
+
+.previewBadge {
+  border: 0.0625rem solid #dfe1ee;
+  border-radius: 62.4375rem;
+  padding: 0.35rem 0.6rem;
+  color: #60677a;
+  font-size: 0.7rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.mapPreview {
+  position: relative;
+  height: 17.5rem;
+  overflow: hidden;
+  margin-block: 1.2rem;
+  border: 0.0625rem solid #e3e5f1;
+  border-radius: 0.8125rem;
+  background: #eef0ff;
+}
+
+.mapPreview svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.mapLabel {
+  position: absolute;
+  right: 0.7rem;
+  bottom: 0.7rem;
+  border: 0.0625rem solid rgb(255 255 255 / 80%);
+  border-radius: 0.4375rem;
+  padding: 0.38rem 0.55rem;
+  background: rgb(255 255 255 / 90%);
+  color: #525a70;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.previewFooter {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.previewFooter > span:first-child {
+  gap: 0.45rem;
+}
+
+.previewCoordinates {
+  text-align: right;
+}
+
+.decorativeOrb {
+  position: absolute;
+  z-index: -1;
+  top: -8%;
+  right: -9%;
+  width: 75%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(121 111 255 / 20%) 0, rgb(121 111 255 / 0%) 68%);
+}
+
+.featureSection {
+  padding-block: 1rem clamp(4.5rem, 8vw, 7rem);
+}
+
+.sectionHeading {
+  max-width: 40rem;
+  margin: 0 auto 2.2rem;
+  text-align: center;
+}
+
+.sectionHeading h2,
+.howCopy h2 {
+  margin: 0.65rem 0 0.7rem;
+  font-family: "Red Hat Display", "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.sectionHeading > p:last-child,
+.howCopy > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.featureCard {
+  min-height: 13.125rem;
+  border: 0.0625rem solid var(--outline);
+  border-radius: 0.9375rem;
+  padding: 1.4rem;
+  background: var(--surface);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-0.1875rem);
+  border-color: #c9c6fb;
+  box-shadow: 0 0.9375rem 2.1875rem rgb(15 23 42 / 7%);
+}
+
+.featureNumber {
+  color: var(--primary);
+  font-family: "Red Hat Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.featureCard h3 {
+  margin: 1.35rem 0 0.55rem;
+  font-size: 1.1rem;
+  letter-spacing: -0.02em;
+}
+
+.featureCard p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.howSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: clamp(4rem, 7vw, 6rem);
+  border: 0.0625rem solid #dfdef7;
+  border-radius: 1.125rem;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  background: linear-gradient(115deg, #f1f0ff, #fff 75%);
+}
+
+.howCopy {
+  max-width: 41.25rem;
+}
+
+.howCopy h2 {
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+}
+
+.footer {
+  display: flex;
+  min-height: 5.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 0.0625rem solid var(--outline);
+}
+
+.footer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.83rem;
+}
+
+@media (max-width: 53.75rem) {
+  .mainNav {
+    display: none;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .heroCopy {
+    max-width: 43.75rem;
+  }
+
+  .previewScene {
+    width: min(100%, 38.75rem);
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 38.75rem) {
+  .headerInner,
+  .hero,
+  .featureSection,
+  .howSection,
+  .footer {
+    width: min(100% - 1.5rem, 70rem);
+  }
+
+  .headerInner {
+    min-height: 4.125rem;
+    gap: 0.7rem;
+  }
+
+  .brand {
+    gap: 0.45rem;
+    font-size: 0.98rem;
+  }
+
+  .brandMark {
+    width: 2.125rem;
+    height: 2.125rem;
+  }
+
+  .headerActions {
+    gap: 0.65rem;
+  }
+
+  .loginLink {
+    font-size: 0.82rem;
+  }
+
+  .headerActions .primaryButton {
+    min-height: 2.5rem;
+    padding: 0.55rem 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .hero {
+    padding-block: 3.8rem 4rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.75rem, 13vw, 4rem);
+  }
+
+  .highlights {
+    gap: 0.6rem;
+  }
+
+  .highlights strong {
+    font-size: 0.85rem;
+  }
+
+  .highlights span {
+    font-size: 0.69rem;
+  }
+
+  .previewCard {
+    padding: 0.85rem;
+    transform: none;
+  }
+
+  .mapPreview {
+    height: 13.75rem;
+  }
+
+  .previewFooter {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .previewCoordinates {
+    text-align: left;
+  }
+
+  .featureGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .featureCard {
+    min-height: auto;
+  }
+
+  .howSection {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 3.5rem;
+  }
+
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .previewCard,
+  .primaryButton,
+  .secondaryButton,
+  .mainNav a,
+  .loginLink,
+  .featureCard,
+  .footer > a:last-child {
+    transition: none;
+  }
+
+  .previewScene:hover .previewCard,
+  .primaryButton:hover,
+  .featureCard:hover {
+    transform: none;
+  }
+}
